@@ -1,0 +1,1 @@
+{"dependencies":{"express":"^4.19.2","ws":"^8.17.0"},"description":"Morpion online server — rooms, moves, pair bonus and Pro gate (see ../PROTOCOL.md)","engines":{"node":">=24"},"main":"server.js","name":"morpion-server","scripts":{"start":"node server.js","test":"node test/test-server.js"},"version":"1.0.0"}
